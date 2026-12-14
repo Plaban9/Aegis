@@ -14,6 +14,17 @@ Aegis is a personal learning and portfolio project focused on understanding:
 
 The project is being built from first principles as part of my transition toward stronger C++ gameplay and systems programming.
 
+## Development Philosophy
+
+This project is being developed as a learning exercise focused on understanding the theory and implementation of:
+
+- Data-Oriented Design (DOD)
+- Entity Component Systems (ECS)
+- Memory locality and cache-friendly programming
+- RTS-style simulation architecture
+
+The goal is not to build a complete RTS game, but to gain a deeper understanding of the systems that make large-scale simulations possible.
+
 ---
 
 ## Learning Goals

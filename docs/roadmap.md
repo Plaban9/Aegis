@@ -1,23 +1,26 @@
-# Aegis Roadmap
+# Roadmap
 
 ## Phase 1
-- Learn DOD fundamentals
-- Learn ECS fundamentals
-- Entity IDs
-- Position Component
-- Velocity Component
-- Movement System
+
+- [ ] CPU Cache Research
+- [ ] Data-Oriented Design
+- [ ] ECS Fundamentals
+- [ ] Basic ECS Implementation
 
 ## Phase 2
-- Raylib integration
-- Entity rendering
-- FPS display
+
+- [ ] Raylib Integration
+- [ ] Entity Rendering
+- [ ] Movement System
 
 ## Phase 3
-- Large entity counts
-- Profiling
-- Optimisation
+
+- [ ] Large Entity Counts
+- [ ] Performance Metrics
+- [ ] Profiling
 
 ## Phase 4
-- Spatial hashing
-- RTS-style unit simulation
+
+- [ ] Spatial Hashing
+- [ ] Target Acquisition
+- [ ] RTS Combat

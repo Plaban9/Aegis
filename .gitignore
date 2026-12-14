@@ -30,3 +30,18 @@
 *.exe
 *.out
 *.app
+
+# Build output
+build/
+bin/
+out/
+
+# Raylib generated files
+*.exe
+*.pdb
+
+# VS Code
+.vscode/
+
+# Visual Studio
+.vs/

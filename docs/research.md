@@ -1,7 +1,7 @@
 # Research Journal
 
 ## Phase 1 - Foundations 
-- Phase 1(./phase-1-foundations/)
+- [Phase 1 - Foundation](./phase-1-foundations/)
 
 ### 2026-12-14
 #### Project Kickoff
